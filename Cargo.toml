@@ -1,0 +1,15 @@
+[package]
+name = "rustcanvas-sheet"
+version = "0.1.0"
+edition = "2021"
+description = "Bottom sheets with detents, drag to dismiss and a second sheet stacked or floating over the first, for rustcanvas apps"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/trmquang93/rustcanvas-sheet"
+readme = "README.md"
+keywords = ["rustcanvas", "sheet", "bottom-sheet", "ui"]
+categories = ["gui"]
+include = ["src/**", "README.md", "CHANGELOG.md", "Cargo.toml", "LICENSE-MIT", "LICENSE-APACHE"]
+
+[dependencies]
+rustcanvas = "0.2"
+rustcanvas-motion = "0.1"
